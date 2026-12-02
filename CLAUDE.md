@@ -47,3 +47,6 @@ Siempre el año completo (decisión de Christian, 17/11/2026): el reporte se des
 - `liqc_puede` es la pieza que reemplazan con su seguridad; en SQL Server se exige usuario para abrir y leer.
 - El reporte debería salir directo de su sistema (es un reporte del SIGE), sin Excel de por medio.
 - Exclusivo de Postgres: jsonb, security definer, RLS, `jsonb_to_recordset`.
+
+## Botones por persona (desde el 02/12/2026)
+Bloque `lives-botones` (id `lsBotJs`) en `index.html`; cada pantalla declara sus botones en `window.LS_BOT`. Códigos `LIQ-` en `registra_herramientas` (modo `boton`); quién los tiene, en `bot_permisos`; puerta `bot_api`. Se manejan en el Administrador de usuarios. Mientras `libre_hoy` sea verdadero solo anotan el uso, no bloquean. Es candado de pantalla: lo que guarda conserva además su permiso. Si se cambia el texto, id u `onclick` de un botón, revisar su selector.
